@@ -1,0 +1,20 @@
+export default function GithubLinkPage() {
+  return (
+    <main style={{ padding: '2rem', maxWidth: '700px' }}>
+      <h1>My Project</h1>
+      <p>
+        For my final project I'm covering a Snowsports riding partner app.
+        I'd like my project to showcase it by providing a user-friendly interface for finding and connecting with snowsports enthusiasts.
+        The code for this site will be available on{'https://github.com/jettgirard/webdev_final'}
+        <a
+          href="https://github.com/Rap-24/Rap-24.github.io"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          my GitHub repository
+        </a>
+        .
+      </p>
+    </main>
+  );
+}
